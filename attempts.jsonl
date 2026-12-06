@@ -17,3 +17,4 @@
 {"run_at": "2026-12-05T15:55:24Z", "asof": "2026-12-04", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-04 … 2026-12-04 нэмлээ", "fetched_days": ["2026-12-04"], "render": {"status": "compared", "n_mismatch": 98}}
 {"run_at": "2026-12-05T18:25:50Z", "asof": "2026-12-04", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
 {"run_at": "2026-12-06T15:57:13Z", "asof": "2026-12-05", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-05 … 2026-12-05 нэмлээ", "fetched_days": ["2026-12-05"], "render": {"status": "compared", "n_mismatch": 98}}
+{"run_at": "2026-12-06T18:16:01Z", "asof": "2026-12-05", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
