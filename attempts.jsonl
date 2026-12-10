@@ -23,3 +23,4 @@
 {"run_at": "2026-12-08T19:01:04Z", "asof": "2026-12-07", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-07 … 2026-12-07 нэмлээ", "fetched_days": ["2026-12-07"], "render": {"status": "compared", "n_mismatch": 98}}
 {"run_at": "2026-12-08T21:35:08Z", "asof": "2026-12-07", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
 {"run_at": "2026-12-09T21:40:24Z", "asof": "2026-12-08", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-08 … 2026-12-08 нэмлээ", "fetched_days": ["2026-12-08"], "render": {"status": "compared", "n_mismatch": 95}}
+{"run_at": "2026-12-10T00:23:11Z", "asof": "2026-12-09", "golden_test": "success", "model_version": "v82e4bf3", "status": "not_published", "wikimedia": "not_published", "message": "2026-12-09 өдрийн total_views хараахан гараагүй/дутуу", "fetched_days": []}
