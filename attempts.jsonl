@@ -40,3 +40,4 @@
 {"run_at": "2026-12-16T19:39:22Z", "asof": "2026-12-15", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
 {"run_at": "2026-12-17T13:44:11Z", "asof": "2026-12-16", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-16 … 2026-12-16 нэмлээ", "fetched_days": ["2026-12-16"], "render": {"status": "compared", "n_mismatch": 94}}
 {"run_at": "2026-12-17T16:03:54Z", "asof": "2026-12-16", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
+{"run_at": "2026-12-18T13:19:48Z", "asof": "2026-12-17", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-17 … 2026-12-17 нэмлээ", "fetched_days": ["2026-12-17"], "render": {"status": "compared", "n_mismatch": 91}}
