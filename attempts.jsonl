@@ -61,3 +61,4 @@
 {"run_at": "2026-12-27T13:56:06Z", "asof": "2026-12-26", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-26 … 2026-12-26 нэмлээ", "fetched_days": ["2026-12-26"], "render": {"status": "compared", "n_mismatch": 94}}
 {"run_at": "2026-12-27T16:38:36Z", "asof": "2026-12-26", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
 {"run_at": "2026-12-28T17:13:19Z", "asof": "2026-12-27", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-27 … 2026-12-27 нэмлээ", "fetched_days": ["2026-12-27"], "render": {"status": "compared", "n_mismatch": 94}}
+{"run_at": "2026-12-28T20:20:36Z", "asof": "2026-12-27", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
