@@ -68,3 +68,4 @@
 {"run_at": "2026-12-30T17:18:34Z", "asof": "2026-12-29", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
 {"run_at": "2026-12-31T14:53:04Z", "asof": "2026-12-30", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-30 … 2026-12-30 нэмлээ", "fetched_days": ["2026-12-30"], "render": {"status": "skipped", "reason": "HTTPError: 429 Client Error: Too Many Requests for url: https://trandviz.onrender.com/api/trending"}}
 {"run_at": "2026-12-31T17:30:39Z", "asof": "2026-12-30", "golden_test": "success", "model_version": "v82e4bf3", "status": "already_logged"}
+{"run_at": "2027-01-01T15:21:13Z", "asof": "2026-12-31", "golden_test": "success", "model_version": "v82e4bf3", "status": "logged", "wikimedia": "ok", "message": "2026-12-31 … 2026-12-31 нэмлээ", "fetched_days": ["2026-12-31"], "render": {"status": "compared", "n_mismatch": 13}}
